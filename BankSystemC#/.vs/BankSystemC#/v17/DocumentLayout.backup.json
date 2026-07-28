@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jiwoo\\source\\repos\\BankSystemC#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7126FF5C-7F3D-46EB-B99B-32450B3BD5ED}|BankSystemC#\\BankSystemC#.csproj|c:\\users\\jiwoo\\source\\repos\\banksystemc#\\banksystemc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7126FF5C-7F3D-46EB-B99B-32450B3BD5ED}|BankSystemC#\\BankSystemC#.csproj|solutionrelative:banksystemc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jiwoo\\source\\repos\\BankSystemC#\\BankSystemC#\\Program.cs",
+              "RelativeDocumentMoniker": "BankSystemC#\\Program.cs",
+              "ToolTip": "C:\\Users\\jiwoo\\source\\repos\\BankSystemC#\\BankSystemC#\\Program.cs",
+              "RelativeToolTip": "BankSystemC#\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T01:33:19.021Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
