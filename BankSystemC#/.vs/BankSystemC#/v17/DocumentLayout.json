@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jiwoo\\source\\repos\\BankSystemC#\\",
+  "WorkspaceRootPath": "C:\\Users\\jiwoo\\BankSystemC-\\BankSystemC#\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7126FF5C-7F3D-46EB-B99B-32450B3BD5ED}|BankSystemC#\\BankSystemC#.csproj|c:\\users\\jiwoo\\source\\repos\\banksystemc#\\banksystemc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7126FF5C-7F3D-46EB-B99B-32450B3BD5ED}|BankSystemC#\\BankSystemC#.csproj|solutionrelative:banksystemc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jiwoo\\BankSystemC-\\BankSystemC#\\BankSystemC#\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankSystemC#\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\jiwoo\\source\\repos\\BankSystemC#\\BankSystemC#\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\jiwoo\\BankSystemC-\\BankSystemC#\\BankSystemC#\\Program.cs",
               "RelativeDocumentMoniker": "BankSystemC#\\Program.cs",
-              "ToolTip": "C:\\Users\\jiwoo\\source\\repos\\BankSystemC#\\BankSystemC#\\Program.cs",
-              "RelativeToolTip": "BankSystemC#\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\jiwoo\\BankSystemC-\\BankSystemC#\\BankSystemC#\\Program.cs*",
+              "RelativeToolTip": "BankSystemC#\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-28T01:33:19.021Z",
               "EditorCaption": ""
